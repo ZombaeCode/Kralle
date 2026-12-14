@@ -1,0 +1,58 @@
+Kralle by GraceVel - source code, licences and privacy
+======================================================
+
+Kralle.exe      Kralle 1.0. Copyright 2026 GraceVel.
+                GNU General Public License version 3 or (at your option) any later version
+                (GPL-3.txt). It includes Checkers System Tal, see below.
+
+Stockfish.exe   Stockfish 11 (tag sf_11, commit c3483fa9a7d7c0ffa9fcc32b467ca844cfb63790).
+                GNU General Public License version 3 (GPL-3.txt). Built without changes.
+                Authors: Stockfish-AUTHORS.txt. https://github.com/official-stockfish/Stockfish
+
+Fairy.exe       Fairy-Stockfish 14 (tag fairy_sf_14, commit f3e6969d11d1bec17eba26e7ae0e629ad4af71dd).
+                GNU General Public License version 3 (GPL-3.txt). MODIFIED for Kralle in December 2026:
+                src/uci.cpp adds the "validate" and "state" commands. Built with its embedded network
+                switched off. Authors: Fairy-AUTHORS.txt. https://github.com/fairy-stockfish/Fairy-Stockfish
+
+All three programs were compiled with llvm-mingw 20261202 (UCRT, x86_64).
+
+Source code: Kralle-source.zip is offered free of charge beside every Kralle.zip download, on
+gracevel.com/download and on the Kralle releases page on GitHub. It contains the complete
+corresponding source of all three programs: the Kralle source, the unmodified upstream Stockfish
+and Fairy-Stockfish archives, the modified Fairy-Stockfish file, Checkers System Tal with its data,
+and the scripts that build these binaries and this package.
+
+Checkers System Tal (built into Kralle.exe, with nnue.bin and egdb.bin) is by Chris Whittington
+under the Apache License 2.0: Tal-LICENSE.txt, Tal-NOTICE.txt, Tal-THIRD-PARTY-NOTICES.txt.
+
+Compiler runtime notices: LLVM-MinGW-LICENSE.txt, MinGW-w64-runtime-LICENSE.txt, winpthreads-LICENSE.txt.
+
+The Kralle portrait (Kralle.png), the Kralle character, its dialogue and the GraceVel and Kralle
+names are GraceVel's own. The source licence covers the software; it grants no trademark rights.
+
+These programs come with ABSOLUTELY NO WARRANTY, to the extent permitted by law (GPL-3.txt,
+sections 15 and 16).
+
+Windows x64 binaries, SHA-256
+Kralle.exe     5FF2313771BA0CF2FBD352E94FD52002554B5AD9D886803A464087B2E27D4777
+Stockfish.exe  2ADC7D9F5527CD60CE28DBA2D7834C26D88B8D5540D7D2EA5BFA8C197B9D41BE
+Fairy.exe      9080F2456B7DF7531946C0574EE4D648A036F02B93C735A278D0E56BF3C63179
+
+Fairy's modified state command also reports a legal intended chess draw claim when available.
+The engines retain their upstream grants of GPL version 3 or any later version.
+
+Local play and privacy
+
+Kralle has no developer account, telemetry or cloud save. Local offline play needs no network
+access. Link shares game information, tournament entries and chosen aliases with participants.
+Use synthetic aliases. Only share role invitations privately with trusted participants. A shared
+code grants access until it expires or is replaced. Verify players before assigning seats.
+LAN participants can see network addresses. Nearby discovery advertises a random session label
+and port. It is optional. Leave network protections enabled. Windows services, clipboard history,
+backups, screenshots and other applications operate independently.
+
+Recovery is optional. Store it in a private local folder outside synced storage. Reopen it with
+the same Windows account at the same path. Use a single organizer. Do not roll back a live event.
+Sessions, exports, preferences and ordinary tournament files remain on your device if saved.
+Keep private files off projectors. Review and remove local copies when no longer needed.
+Windows supplies fonts locally. No web fonts, graphics or analytics are fetched by the game.

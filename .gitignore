@@ -1,0 +1,11 @@
+# Build outputs and the downloaded toolchain (see BUILD.md)
+/build/
+/toolchain/
+# Release assets are published on the Releases page, not committed
+/Kralle.zip
+/Kralle-source.zip
+/SHA256SUMS
+# Local files Kralle writes when run from a source folder
+*.log
+Thumbs.db
+desktop.ini

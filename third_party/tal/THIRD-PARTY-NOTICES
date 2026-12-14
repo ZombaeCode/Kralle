@@ -1,0 +1,39 @@
+Third-party notices for Checkers System Tal
+==========================================
+
+The engine, its network, endgame databases, opening book and tools are
+Chris Whittington's own work (see NOTICE).
+
+1. src/engine/inflate.cpp - the raw-deflate decoder for the endgame database
+   blocks is written after Mark Adler's puff.c, part of zlib
+   (https://github.com/madler/zlib/tree/develop/contrib/puff), which is
+   under the zlib licence:
+
+------------------------------------------------------------------------------
+  Copyright (C) 2002-2013 Mark Adler, all rights reserved
+
+  This software is provided 'as-is', without any express or implied
+  warranty.  In no event will the author be held liable for any damages
+  arising from the use of this software.
+
+  Permission is granted to anyone to use this software for any purpose,
+  including commercial applications, and to alter it and redistribute it
+  freely, subject to the following restrictions:
+
+  1. The origin of this software must not be misrepresented; you must not
+     claim that you wrote the original software. If you use this software
+     in a product, an acknowledgment in the product documentation would be
+     appreciated but is not required.
+  2. Altered source versions must be plainly marked as such, and must not be
+     misrepresented as being the original software.
+  3. This notice may not be removed or altered from any source distribution.
+------------------------------------------------------------------------------
+
+2. The CheckerBoard engine interface (host/cbengine.cpp, host/cbhost.cpp)
+   follows the published CheckerBoard engine API (getmove, enginecommand)
+   by Martin Fierz; no CheckerBoard code is included.
+
+No other engine's code, network, book or database is part of this project.
+The engines it was measured against (Cake, KingsRow, GuiNN Checkers) are
+their authors' work and are not distributed here; the test tools in tools/
+refer to them only by path.
