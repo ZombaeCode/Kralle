@@ -47,7 +47,7 @@ Kralle's own source code is licensed under the **GNU General Public License vers
 
 Kralle includes or works with third-party software under its own terms: Stockfish and Fairy-Stockfish (GPL-3.0), Checkers System Tal by Chris Whittington (Apache License 2.0) and the LLVM-MinGW toolchain runtime. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
-The GraceVel and Kralle names, the Kralle character and portrait (`assets/Kralle.png`) and the character's dialogue are GraceVel's own. The GPL covers this software; it grants no trademark rights in those names. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md#gracevel-names-and-artwork) for the terms that apply to the artwork in this repository.
+Kralle's original artwork, insignia (`src/Kralle.ico`), dialogue and translations are also licensed under GPL-3.0-or-later. The Kralle character portrait (`assets/Kralle.png`) is additionally available under the [Creative Commons Attribution-ShareAlike 4.0 International licence](https://creativecommons.org/licenses/by-sa/4.0/) (CC BY-SA 4.0), at your choice. Neither licence grants trademark rights in the GraceVel or Kralle names. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md#kralle-artwork-dialogue-and-translations).
 
 ## No warranty
 

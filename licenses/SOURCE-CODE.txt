@@ -27,8 +27,10 @@ under the Apache License 2.0: Tal-LICENSE.txt, Tal-NOTICE.txt, Tal-THIRD-PARTY-N
 
 Compiler runtime notices: LLVM-MinGW-LICENSE.txt, MinGW-w64-runtime-LICENSE.txt, winpthreads-LICENSE.txt.
 
-The Kralle portrait (Kralle.png), the Kralle character, its dialogue and the GraceVel and Kralle
-names are GraceVel's own. The source licence covers the software; it grants no trademark rights.
+Kralle's artwork, insignia, dialogue (Kralle-dialogue.txt) and translations (Translations.txt) are
+also GPL version 3 or later. The character portrait (Kralle.png) may instead be used under
+CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Neither licence grants trademark
+rights in the GraceVel or Kralle names.
 
 These programs come with ABSOLUTELY NO WARRANTY, to the extent permitted by law (GPL-3.txt,
 sections 15 and 16).

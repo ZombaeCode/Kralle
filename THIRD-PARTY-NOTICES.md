@@ -4,12 +4,12 @@ Kralle combines GraceVel's own code with separately licensed components. Each ke
 
 | Component | Where | Licence | Changes |
 | --- | --- | --- | --- |
-| Kralle application code | `src/` (except `src/uci.cpp`), `Build.cmd`, `Package.ps1`, `Launch-Kralle.cmd` | GPL-3.0-or-later, [LICENSE](LICENSE) | Original work |
+| Kralle application code and insignia | `src/` (except `src/uci.cpp`; includes the insignia `src/Kralle.ico`), `Build.cmd`, `Package.ps1`, `Launch-Kralle.cmd` | GPL-3.0-or-later, [LICENSE](LICENSE) | Original work |
 | Stockfish 11 | `engines/Stockfish-sf_11.zip`, built as `Stockfish.exe` | GPL-3.0, upstream grant of version 3 or any later version | None |
 | Fairy-Stockfish 14 | `engines/Fairy-Stockfish-fairy_sf_14.zip` and `src/uci.cpp`, built as `Fairy.exe` | GPL-3.0, upstream grant of version 3 or any later version | `src/uci.cpp` replaces upstream `src/uci.cpp` |
 | Checkers System Tal | `third_party/tal/`, compiled into `Kralle.exe`; `nnue.bin` and `egdb.bin` ship beside it | Apache License 2.0 | None to the engine source or data |
 | LLVM-MinGW 20261202 runtime | Statically linked into all three executables | Apache 2.0 with LLVM Exceptions; MinGW-w64 runtime; winpthreads | None |
-| GraceVel names and artwork | `assets/` | See below | Original work |
+| Kralle artwork, dialogue and translations | `assets/` | GPL-3.0-or-later; the portrait also CC BY-SA 4.0 | Original work |
 
 ## Stockfish 11
 
@@ -33,11 +33,15 @@ The NOTICE reads, in part: *"This product was created by Chris Whittington. It i
 
 All three executables are statically linked with the runtime of llvm-mingw 20261202 (UCRT, x86_64), <https://github.com/mstorsjo/llvm-mingw>. Notices: [licenses/LLVM-MinGW-LICENSE.txt](licenses/LLVM-MinGW-LICENSE.txt), [licenses/MinGW-w64-runtime-LICENSE.txt](licenses/MinGW-w64-runtime-LICENSE.txt), [licenses/winpthreads-LICENSE.txt](licenses/winpthreads-LICENSE.txt). Windows itself supplies the system libraries (GDI+, Winsock, Schannel, the Universal C Runtime) and fonts; none are distributed.
 
-## GraceVel names and artwork
+## Kralle artwork, dialogue and translations
 
-The names GraceVel and Kralle, the Kralle character, the portrait `assets/Kralle.png` and the character's dialogue (`assets/Kralle-dialogue.txt`, with its translations in `assets/Translations.txt`) are © 2026 GraceVel. They are not covered by the GPL grant for the code.
+Copyright © 2026 GraceVel. The Kralle character portrait (`assets/Kralle.png`), the insignia (`src/Kralle.ico`), the character's dialogue (`assets/Kralle-dialogue.txt`) and its translations (`assets/Translations.txt`) are licensed under the GNU General Public License version 3 or (at your option) any later version, like the rest of Kralle. The translations were machine-written from the original dialogue.
 
-You may copy and distribute these three files, unmodified, as part of Kralle or of a modified version of Kralle, including in source form. A modified version that is not distributed by GraceVel should make that clear and must not suggest endorsement by GraceVel; you may replace the portrait and dialogue with your own. No other rights in the names, character or artwork are granted.
+The Kralle character portrait is dual-licensed: you may instead use it under the Creative Commons Attribution-ShareAlike 4.0 International licence, <https://creativecommons.org/licenses/by-sa/4.0/>. Suggested attribution: *"Kralle" character portrait © 2026 GraceVel, CC BY-SA 4.0.*
+
+## Names
+
+GraceVel and Kralle are the project's names. The licences above cover copyright in the code, artwork and text; they grant no trademark rights in these names. A modified version should not suggest that it is made or endorsed by GraceVel.
 
 ## Typefaces and system components
 
