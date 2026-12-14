@@ -1,7 +1,7 @@
 Kralle by GraceVel - source code, licences and privacy
 ======================================================
 
-Kralle.exe      Kralle 1.0. Copyright 2026 GraceVel.
+Kralle.exe      Kralle 1.0.1. Copyright 2026 GraceVel.
                 GNU General Public License version 3 or (at your option) any later version
                 (GPL-3.txt). It includes Checkers System Tal, see below.
 
